@@ -1,0 +1,13 @@
+{
+  "base_url": "https://yourusername.github.io/tamil-meme-templates/images/",
+  "templates": [
+    {
+      "id": "vad_001",
+      "title": "Aahaan Shock",
+      "actor": "Vadivelu",
+      "emotion": "shock",
+      "tags": ["aahaan", "surprised", "reaction"],
+      "file": "vadivelu_shock_01.webp"
+    }
+  ]
+}
